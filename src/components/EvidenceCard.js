@@ -52,11 +52,11 @@ function EvidenceCard(props) {
               <span>Reference:</span> {el.source.sourceReference}
             </p>
           </div>
-          <ul>
-            {el.tags.map((tag) => (
-              <li key={tag.title}>{tag.title}</li>
-            ))}
-          </ul>
+          <div className={styles.tags}>
+          {el.tags.map((tag) => (
+            <span className={styles.tag}>{tag.title}</span>
+          ))}
+          </div>
         </li>
       ))}
     </ul>
